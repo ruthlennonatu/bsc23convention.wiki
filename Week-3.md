@@ -1,0 +1,2 @@
+# React Developer Tool
+For overall performance I think that using the React Developer Tools browser extension will provide an easy and efficient way to inspect the project's code. It is also very easy to install as it is only a browser extension. More information about React Developer Tools are available here: https://chrome.google.com/webstore/detail/react-developer-tools/fmkadmapgofadopljbjfkapdkoienihi
