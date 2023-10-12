@@ -1,5 +1,5 @@
 # Useful Tools
-## React Developer Tools - Performance
+## React Developer Tools - Debugging & Efficiency
 For overall performance I think that using the React Developer Tools browser extension will provide an easy and efficient way to inspect the project's code. Because it offers a strong and user-friendly method for inspecting, debugging, and optimising React applications, React Developer Tools are an invaluable resource for web developers. Developers can monitor props and state, examine the component hierarchy, and even edit them in real-time using this browser extension, which works with both Chrome and Firefox. By showing component updates and performance bottlenecks, it streamlines the debugging process and facilitates the swift identification and resolution of problems. React Developer Tools enable developers to comprehend the behaviour and structure of their applications on a deeper level, which improves user experiences and development efficiency.It is also very easy to install as it is only a browser extension (Conor Dolan). More information about React Developer Tools are available here: https://chrome.google.com/webstore/detail/react-developer-tools/fmkadmapgofadopljbjfkapdkoienihi
 
 ## Vite 
